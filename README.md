@@ -6,7 +6,7 @@ Website profissional da Isabel Carvalho, com áreas dedicadas a apresentação, 
 
 **Versão visual aprovada:** Boutique Relacional 2.3 — revisão mobile.
 
-O repositório GitHub é **público**, mas a publicação do website pelo GitHub Pages permanece pendente de revisão. O conteúdo é parcialmente demonstrativo e **não está pronto para lançamento público**.
+O repositório é **público** e foi autorizado o lançamento de uma **pré-visualização pública no GitHub Pages**. O conteúdo curricular e o portefólio permanecem demonstrativos/em atualização; a versão integral e a indexação em motores de pesquisa ainda exigem revisão.
 
 ### Decisões visuais preservadas
 
@@ -33,8 +33,8 @@ Abra `index.html` num navegador. Não exige compilação nem dependências JavaS
 
 - A apresentação curricular, os projetos e alguns textos ainda precisam de dados reais validados.
 - O formulário **não envia mensagens**: apenas gera texto para copiar.
-- O HTML inclui `noindex,nofollow` e identificações de protótipo, a rever na publicação.
+- O HTML mantém `noindex,follow` nesta fase de pré-visualização, para desencorajar a indexação até os conteúdos estarem validados. O cumprimento da diretiva depende dos motores de pesquisa.
 - Os logótipos PNG foram derivados da versão de avaliação. A versão final deverá receber os ficheiros SVG originais.
 - Ainda não existem contactos profissionais confirmados para publicação.
 
-**Não ativar o GitHub Pages sem nova revisão e aprovação.** O código do repositório já é público.
+**Pré-visualização pública autorizada em 2026-11-27.** Ativação através de Settings → Pages → Deploy from a branch → main → /(root). Antes de promover o site como currículo definitivo, rever os conteúdos e contactos.
